@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "hD2_x8HT4rboRadh9SZEj"
+uri = "file://collabdocs-source.tar.gz"
+type = "unspecified"
+title = "CollabDocs Source Code"
