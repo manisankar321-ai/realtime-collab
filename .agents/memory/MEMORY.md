@@ -1,0 +1,3 @@
+- [Express mergeParams typing](express-merge-params.md) — req.params fields are `string | string[]` with mergeParams routers; always cast with `as string`.
+- [Socket.io on API server](socketio-setup.md) — Socket.io mounted at `/api/socket.io`; index.ts creates httpServer wrapping Express app.
+- [Recursive async return type](recursive-async-type.md) — TypeScript can't infer return type of recursive async functions; always add explicit `Promise<ReturnType>`.
